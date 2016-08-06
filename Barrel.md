@@ -3,6 +3,9 @@
 * [[Aged Fluid | Barrel#aged-fluid]]
 * [[Fluid Combination | Barrel#fluid-combination]]
 
+***
+
+
 #Fluid Conversion
 ##Add Fluid Conversion Recipe
 
@@ -26,6 +29,9 @@ Input Stack, Input Fluid(in mb)
 
     mods.Terrafirmacraft.Barrel.removeItemFluidConversion(<terrafirmacraft:item.Log>, <liquid:freshwater> * 1000);
 
+***
+
+
 #Item Conversion
 ##Add Item Conversion Recipe
 
@@ -42,6 +48,9 @@ Input Stack, Input Fluid(in mb)
 
     mods.Terrafirmacraft.Barrel.removeItemConversion(<terrafirmacraft:Sand:*> * 16, <liquid:limewater> * 100);
 
+***
+
+
 #Aged Fluid
 ##Add Aged Fluid Recipe
 
@@ -50,6 +59,9 @@ Output Fluid(in mb), Input Fluid(in mb), Min Tech Level (Default: 1, Optional), 
     mods.Terrafirmacraft.Barrel.ageFluid(<liquid:milkcurdled> * 1000, <liquid:milk> * 1000, 0, true, 1);
     mods.Terrafirmacraft.Barrel.ageFluid(<liquid:milkcurdled> * 1000, <liquid:milk> * 1000, 0);
     mods.Terrafirmacraft.Barrel.ageFluid(<liquid:milkcurdled> * 1000, <liquid:milk> * 1000);
+
+***
+
 
 #Fluid Combination
 ##Add Fluid Combination Recipe
