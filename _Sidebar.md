@@ -6,3 +6,4 @@
 * [[Knapping | Knapping]]
 * [[Loom | Loom]]
 * [[Quern | Quern]]
+* [[Changelog | Changelog]]
