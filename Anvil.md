@@ -1,9 +1,6 @@
-* [[Add Anvil Recipe | Anvil#add-anvil-recipe]]
-* [[Remove Anvil Recipe | Anvil#remove-anvil-recipe]]
-* [[Add Welding Recipe | Anvil#add-welding-recipe]]
-* [[Remove Welding Recipe | Anvil#remove-welding-recipe]]
-* [[Add Plan | Anvil#add-plan]]
-* [[Remove Plan | Anvil#remove-plan]]
+* [[Anvil Recipes | Anvil#anvil-recipes]]
+* [[Welding Recipes | Anvil#welding-recipes]]
+* [[Anvil Plans | Anvil#anvil-plans]]
 
 ***
 **Anvil Tiers**
@@ -38,6 +35,8 @@ Armor: "chestplate", "legsplate", "bootsplate", "helmplate"
 Misc: "trapdoor", "grill", "oillamp", "hopper"
 ***
 
+
+#Anvil Recipes
 ##Add Anvil Recipe
 
 Output Stack, Input Stack 1, Input Stack 2[Optional], Plan Name, Minimal Anvil Tier (Range 0-7)
@@ -54,6 +53,10 @@ Output Stack, Input Stack 1, Input Stack 2 [Optional], Plan Name, Minimal Anvil 
 
     mods.Terrafirmacraft.Anvil.removeAnvilRecipe(<terrafirmacraft:item.Wrought Iron Scythe Blade>, <terrafirmacraft:item.Wrought Iron Ingot>, "scythe", 3);
 
+***
+
+
+#Welding Recipes
 ##Add Welding Recipe
 
 Output Stack, Input Stack 1, Input Stack 2, Minimal Anvil Tier (Range 0-7)
@@ -65,6 +68,9 @@ Output Stack, Input Stack 1, Input Stack 2, Minimal Anvil Tier (Range 0-7)
 Output Stack, Input Stack 1, Input Stack 2, Minimal Anvil Tier (Range 0-6)
 
     mods.Terrafirmacraft.Anvil.removeWeldRecipe(<terrafirmacraft:item.Wrought Iron Double Ingot>, <terrafirmacraft:item.Wrought Iron Ingot>,<terrafirmacraft:item.Wrought Iron Ingot>, 2);
+
+***
+
 
 #Anvil Plans
 
@@ -84,7 +90,6 @@ Anvil plans also contain the rules used in the anvil to create the desired item.
 
 Any=1, BendAny=2, BendLast=3, BendLastTwo=4, BendNotLast=5,  BendSecondFromLast=6, BendThirdFromLast=7, DrawAny=8, DrawLast=9, DrawLastTwo=10, DrawNotLast=11, DrawSecondFromLast=12, DrawThirdFromLast=13, HitAny=14, HitLast=15, HitLastTwo=16, HitNotLast=17, HitSecondFromLast=18, HitThirdFromLast=19, PunchAny=20, PunchLast=21, PunchLastTwo=22, PunchNotLast=23, PunchSecondFromLast=24, PunchThridFromLast=25, ShrinkAny=26, ShrinkLast=27, ShrinkLastTwo=28, ShrinkNotLast=29, ShrinkSecondFromLast=30, ShrinkThirdFromLast=31, UpsetAny=32, UpetLast=33, UpsetLastTwo=34, UpsetNotLast=35, UpsetSecondFromLast=36, UpsetThirdFromLast=37
 
-***
 
 ##Add Plan
 
