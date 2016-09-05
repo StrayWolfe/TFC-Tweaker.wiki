@@ -38,7 +38,7 @@ Misc: "trapdoor", "grill", "oillamp", "hopper"
 
 #Anvil Recipes
 ##Add Anvil Recipe
-
+Support for item reuse and transformation functions for Input Stack 1 and Input Stack 2
 Output Stack, Input Stack 1, Input Stack 2[Optional], Plan Name, Minimal Anvil Tier (Range 0-7)
 
     mods.Terrafirmacraft.Anvil.addAnvilRecipe(<minecraft:shears>, <terrafirmacraft:item.Wrought Iron Sheet>, <terrafirmacraft:item.Wrought Iron Sheet>, "shears", 3);
